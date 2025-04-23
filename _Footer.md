@@ -1,1 +1,1 @@
-> Any further questions that aren't answered by this wiki? Contact me through my discord: ```Magisc```
+Any further questions that aren't answered by this wiki? Contact me through my discord: ```Magisc```
